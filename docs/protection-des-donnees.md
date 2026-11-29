@@ -155,7 +155,7 @@ Au regard des neuf critères du CEPD (lignes directrices WP248), le traitement n
 - pas de personnes vulnérables visées : l'application est réservée aux personnes majeures ;
 - pas de technologie innovante ni de décision automatisée produisant des effets juridiques.
 
-Une analyse d'impact ne paraît donc pas obligatoire. Elle est **réalisée quand même**, à titre de bonne pratique
+Une analyse d'impact ne paraît donc pas obligatoire. Elle est **[réalisée quand même](analyse-impact.md)**, à titre de bonne pratique
 (méthode CNIL), et sera réexaminée si l'application grandit ou ajoute des fonctions (messagerie, géolocalisation, photos partagées).
 
 ## 8. Violation de données (articles 33 et 34)
@@ -172,7 +172,7 @@ si le risque est élevé, et inscription au registre des violations. Les journau
 | Âge minimum | **18 ans** : pleine capacité à conclure le contrat ; case à cocher à l'inscription | En place |
 | Comptes inactifs | Suppression après **1 an** sans connexion, avertissement 1 mois avant | À mettre en place |
 | Séjours terminés | Suppression **1 an** après la date de fin, membres prévenus 1 mois avant | À mettre en place |
-| Analyse d'impact | Non obligatoire, réalisée quand même | À rédiger |
+| Analyse d'impact | Non obligatoire, réalisée quand même | Rédigée : [analyse d'impact](analyse-impact.md), avec un plan d'action |
 | Données de la version bêta (« Saraillon », août 2026) | Archive remise à l'éditrice, puis suppression de la base : plus de finalité justifiant leur conservation | À faire |
 
 Restent aussi à faire avant une ouverture large au public :

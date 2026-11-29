@@ -6,7 +6,7 @@ Application web pour organiser un séjour entre amis : un espace réservé au gr
 
 Le projet est né de « Saraillon », une application faite pour un séjour réel en août 2026 (planning, défis, repas, galerie, messages). Il est en train de devenir une application ouverte à tous, construite par étapes.
 
-> **Pourquoi ce projet ?** Je me forme au droit des données et de l'IA. Construire une application collective oblige à trancher des questions concrètes : qui voit quoi, combien de temps on garde, que devient une dépense quand son auteur supprime son compte. Ces choix sont documentés dans **[le registre des traitements de Planya](docs/protection-des-donnees.md)**, chaque mesure étant reliée au code qui l'applique.
+> **Pourquoi ce projet ?** Je me forme au droit des données et de l'IA. Construire une application collective oblige à trancher des questions concrètes : qui voit quoi, combien de temps on garde, que devient une dépense quand son auteur supprime son compte. Ces choix sont documentés dans **[le registre des traitements de Planya](docs/protection-des-donnees.md)**, chaque mesure étant reliée au code qui l'applique, et dans **[une analyse d'impact](docs/analyse-impact.md)** (méthode CNIL) avec son plan d'action.
 
 ## Où en est le projet
 
