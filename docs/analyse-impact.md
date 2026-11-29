@@ -126,6 +126,6 @@ gravité) et la disparition (par sa vraisemblance).
 
 | | |
 |---|---|
-| Avis de la responsable du traitement | *Proposition, à valider :* risques résiduels acceptables, sous réserve de mettre en œuvre les mesures de priorité 1 avant une ouverture large au public. |
+| Avis de la responsable du traitement | Risques résiduels acceptables. Les mesures de priorité 1 (sauvegarde régulière, suppression d'un séjour en deux temps) seront en place avant toute ouverture large au public. Validé le 30 novembre 2026. |
 | Avis des personnes concernées (article 35.9) | Non recueilli à ce stade. À faire auprès des premiers groupes utilisateurs. |
 | Prochain réexamen | À l'ajout de la messagerie, des messages privés ou d'une galerie photos, et au plus tard en novembre 2027. |

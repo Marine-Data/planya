@@ -172,11 +172,12 @@ si le risque est élevé, et inscription au registre des violations. Les journau
 | Âge minimum | **18 ans** : pleine capacité à conclure le contrat ; case à cocher à l'inscription | En place |
 | Comptes inactifs | Suppression après **1 an** sans connexion, avertissement 1 mois avant | À mettre en place |
 | Séjours terminés | Suppression **1 an** après la date de fin, membres prévenus 1 mois avant | À mettre en place |
-| Analyse d'impact | Non obligatoire, réalisée quand même | Rédigée : [analyse d'impact](analyse-impact.md), avec un plan d'action |
+| Analyse d'impact | Non obligatoire, réalisée quand même | Validée le 30 novembre 2026 : [analyse d'impact](analyse-impact.md), avec un plan d'action |
 | Données de la version bêta (« Saraillon », août 2026) | Archive remise à l'éditrice, puis suppression de la base : plus de finalité justifiant leur conservation | À faire |
 
 Restent aussi à faire avant une ouverture large au public :
 
+- **Sauvegarde régulière** de la base et **suppression d'un séjour en deux temps** : mesures de priorité 1 de l'[analyse d'impact](analyse-impact.md#4-plan-daction).
 - **Adresse de contact dédiée** pour les demandes RGPD (emplacement prévu : `CONTACT_EMAIL` dans [`js/config.js`](../js/config.js)).
 - **Contrats de sous-traitance** (article 28) : accepter et archiver les DPA de Supabase, GitHub et Brevo, et vérifier
   l'encadrement des transferts vers les États-Unis (Supabase, services de notification).
